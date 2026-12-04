@@ -1,0 +1,6 @@
+2026-02-06 14:51:20 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TEAM" not found (this database is empty); SQL statement:
+select * from team [42104-214]
+2026-02-06 15:11:34 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TEAM" not found (this database is empty); SQL statement:
+select * from team [42104-214]
